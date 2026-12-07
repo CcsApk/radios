@@ -1,1 +1,7 @@
+{
+  "app": "aniversarios",
+  "aparelhos": {
+    "_exemplo": { "estado": "bloqueado", "nota": "linha de exemplo, pode ficar; cole as novas linhas por cima desta" }
+  }
+}
 

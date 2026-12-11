@@ -2,6 +2,7 @@
   "app": "perfis",
   "aparelhos": {
     "efa8d9c575b9726562319b6e": { "estado": "vitalicio", "nota": "A71" },
+    "7ca8a93c74b4c8602cccd17d": { "estado": "vitalicio", "nota": "A70" },
     "_exemplo": { "estado": "bloqueado", "nota": "linha de exemplo, pode ficar; cole as novas linhas por cima desta" }
       }
 }

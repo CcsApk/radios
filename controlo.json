@@ -2,7 +2,7 @@
   "versoes": {
     "radiojota":         { "numero": 0, "nome": "", "link": "", "novidades": "" },
     "radiojota-windows": { "numero": 0, "nome": "", "link": "", "novidades": "" },
-    "perfis":            { "numero": 21, "nome": "2.1", "link": "https://www.google.com", "novidades": "Teste do aviso" },
+    "perfis":            { "numero": 0, "nome": "", "link": "", "novidades": "" },
     "aniversarios":      { "numero": 0, "nome": "", "link": "", "novidades": "" }
   },
   "parados": []

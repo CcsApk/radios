@@ -5,5 +5,5 @@
     "perfis":            { "numero": 0, "nome": "", "link": "", "novidades": "" },
     "aniversarios":      { "numero": 0, "nome": "", "link": "", "novidades": "" }
   },
-    "parados": [ { "codigo": "5CHF-QVV5", "nota": "teste" } ]
+      "parados": []
 }

@@ -3,7 +3,7 @@
     "radiojota":         { "numero": 0, "nome": "", "link": "", "novidades": "" },
     "radiojota-windows": { "numero": 0, "nome": "", "link": "", "novidades": "" },
     "perfis":            { "numero": 21, "nome": "2.1", "link": "https://drive.google.com/file/d/1_9LkJW-a6lWY89oeZbPLQb7SyBR988H6/view?usp=drive_link", "novidades": "Passos do WhatsApp no ecrã dos prioritários" },
-    "aniversarios":      { "numero": 0, "nome": "", "link": "", "novidades": "" }
+    "aniversarios":      { "numero": 23, "nome": "2.3", "link": "https://drive.google.com/file/d/1kPfQwate55w5UrfhT4cxJvGQXJJVV0Js/view?usp=drive_link", "novidades": "Na ficha de cada aniversariante: signo com o elemento e o planeta regente, signo chinês completo (com elemento e yin/yang), dia da semana em que nasceu e fase da Lua nesse dia." }
   },
       "parados": []
 }
